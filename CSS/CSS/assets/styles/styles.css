@@ -1,0 +1,10 @@
+@import url(./global.css);
+p{
+    color: var(--moss-g);
+}
+a {
+    color: var(--moss-g);
+}
+h1{
+    color: var(--moss-g)
+}
